@@ -1,0 +1,254 @@
+.no-scroll {
+  overflow: hidden; 
+}
+
+  
+  .App {
+    text-align: center;
+  }
+  
+  .App-logo {
+    height: 40vmin;
+    pointer-events: none;
+  }
+  
+  @media (prefers-reduced-motion: no-preference) {
+    .App-logo {
+      animation: App-logo-spin infinite 20s linear;
+    }
+  }
+  
+  .background-container {
+    width: 100%;
+    height: 100vh;
+    /* background-image: url('/public/resBackg.jpg'); */
+    background-color: #000046;
+    background-size: cover; 
+    background-position: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+    font-size: 24px; 
+    position: relative;
+  }
+  
+
+  .background-container p {
+    text-align: center;
+  }
+  
+  
+  .App-header {
+    background-color: #282c34;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(10px + 2vmin);
+    color: white;
+  }
+  
+  .App-link {
+    color: #61dafb;
+  }
+  
+  @keyframes App-logo-spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .card-group {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+  
+  .cardgolden {
+    width: calc(33.33% - 20px); 
+    bottom: -30px;
+    height: 335px;
+    margin-bottom: 20px;
+    margin-right: 20px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.02);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    opacity: 0;
+    transform: translateY(100%); 
+    animation: appear 1s forwards; 
+    animation-delay: 0.7s; 
+  
+    background: linear-gradient(135deg, rgba(232, 197, 125, 1), rgba(255, 224, 130, 1) 45%, rgba(255, 236, 179, 1) 55%, rgba(204, 153, 51, 1));
+    box-shadow: 0 0 20px rgba(232, 197, 125, 0.3), inset 0 0 20px rgba(204, 153, 51, 0.3);
+    border: 1px solid rgba(204, 153, 51, 0.8);
+    
+  }
+  
+  .cardgolden .card-img-top {
+    width: 70%;
+    margin-left: 15%;
+  }
+  
+  
+  .cardsilver .card-img-top {
+    width: 70%;
+    margin-left: 15%;
+  }
+  
+  .cardbronze .card-img-top {
+    width: 70%; 
+    margin-left: 15%;
+  }
+  
+  .cardsilver {
+    width: calc(33.33% - 20px);
+    height: 290px;
+    bottom: -76px;
+    right: 2.5vh;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.02);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    opacity: 0; 
+    transform: translateY(100%);
+    animation: appear 1s forwards; 
+    animation-delay: 1.7s; 
+    background: linear-gradient(135deg, #c0c0c0, #c0c0c0 45%, #d3d3d3 55%, #d3d3d3);
+    box-shadow: 0 0 20px rgba(192, 192, 192, 0.3), inset 0 0 20px rgba(169, 169, 169, 0.3);
+    border: 1px solid rgba(192, 192, 192, 0.8);
+  
+  }
+  
+  
+  .cardbronze {
+    width: calc(33.33% - 20px);
+    left: 15px;
+    bottom: -91px;
+    height: 270px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.02);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    opacity: 0; 
+    transform: translateY(100%); 
+    animation: appear 1s forwards;
+    animation-delay: 2.7s;
+  
+    background: linear-gradient(135deg, #cd7f32, #cd7f32 45%, #d2691e 55%, #b87333);
+    box-shadow: 0 0 20px rgba(205, 127, 50, 0.3), inset 0 0 20px rgba(184, 115, 51, 0.3); 
+    border: 1px solid rgba(205, 127, 50, 0.8); 
+  
+  }
+  
+  .card-body {
+    text-align: center;
+    color: #000; 
+  }
+  
+  .card-title {
+    color: rgb(6, 6, 6); 
+  }
+  
+  .card-text {
+    color: rgb(0, 0, 0); 
+  }
+  
+  .card:nth-child(2) {
+    animation-delay: 1.7s; 
+  }
+  
+  .card:last-child {
+    margin-right: 0;
+    animation-delay: 2.6s; 
+  }
+  
+  @keyframes appear {
+    0% {
+      opacity: 0; 
+      transform: translateY(100%); 
+    }
+    80% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0); 
+    }
+  }
+  
+  
+  @keyframes glowing {
+    0% {
+      border-color: rgba(0, 255, 255, 0.7);
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    }
+    100% {
+      border-color: rgba(0, 255, 255, 0.9);
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.7);
+    }
+  }
+  
+  .card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  .card-body {
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .card-title {
+    margin-top: 8px; 
+    margin-bottom: 10px; 
+    font-size: 18px;
+    font-weight: bold; 
+  }
+  
+  .card-text {
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+  
+  .text-muted {
+    color: #6c757d;
+  }
+  
+  @media screen and (max-width: 70%) {
+    .card {
+      width: calc(50% - 20px); 
+      margin-right: 20px; 
+      min-width: calc(50% - 20px); 
+    }
+  }
+  
+  
+  
+  /* @keyframes confetti-fall {
+    0% {
+      transform: translateY(-100vh) rotate(0deg);
+    }
+    100% {
+      transform: translateY(100vh) rotate(360deg);
+    }
+  } */
+  
+  /* .confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: #f00; 
+    animation: confetti-fall 5s linear infinite;
+  } */
+  

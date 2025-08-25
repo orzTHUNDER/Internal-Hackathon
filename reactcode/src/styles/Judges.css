@@ -1,0 +1,56 @@
+/* Judges.css */
+.judges-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+  }
+ 
+  .arrow {
+    font-size: 40px;
+    cursor: pointer;
+  }
+ 
+  .judge-group {
+    display: flex;
+  }
+ 
+  .judge-item {
+    text-align: center;
+    margin: 0 10px; /* Adjust as needed for spacing */
+  }
+ 
+  .judge-item img {
+    width: 300px; /* Adjust as needed */
+    height: 300px; /* Adjust as needed */
+    border-radius: 50%;
+  }
+ 
+  .judges-title{
+    text-align: center;
+    font-size: 30px;
+    /* color: #c98080; */
+    /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+  }
+
+  .apply-judge{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 7vh;
+  }
+
+  .apply-btn{
+      /* background-color: rgb(72, 151, 255) !important; */
+      background-color: rgb(0, 14, 54) !important;
+      color: #fff !important;
+      font-family: 'Roboto' !important;
+      font-size: x-large !important;
+      /* display: inline !important; */
+      display: block !important;
+      width: max-content !important;
+      margin: auto !important;
+      border: 2px solid #fff !important;
+      border-radius: 20px !important;
+  }

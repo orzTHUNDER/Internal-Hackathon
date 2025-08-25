@@ -1,0 +1,17 @@
+.selector-container {
+  /* position: absolute; */
+  /* left: 50px; Adjust the left position as needed */
+  /* top: 50%; */
+  /* transform: translateY(-50%); */
+ 
+  padding: 20px;
+  /* background-color: #f9f9f9; */
+  background-color: white;
+  border: 1px solid #ccc; /* Add border */
+  border-radius: 15px; /* Add border radius */
+  overflow: hidden; /* Hide overflowing content */
+}
+
+.select {
+  margin-bottom: 10px;
+}

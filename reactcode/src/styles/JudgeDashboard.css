@@ -1,0 +1,133 @@
+.judge-dashboard{
+    background-color: aliceblue;
+    padding-top: 75px;
+    /* font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; */
+    /* font-family: "Roboto", "Helvetica", "Arial", sans-serif; */
+}
+body{
+  background-color: aliceblue;
+}
+ 
+.profile-quote{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.profile-judge{
+    /* display: inline; */
+}
+ 
+.BoxbelowNav{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+ 
+.greeting{
+    /* font-size: xx-large;
+    font-style: oblique; */
+}
+ 
+.judge-quote p {
+    font-size: 30px;
+    max-width: 800px;
+    word-wrap: break-word;
+    text-align: center;
+    /* font-family: "Playfair Display", serif; */
+    font-optical-sizing: auto;
+    font-weight: 700;
+    /* font-style: italic; */
+    color: black;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    animation: typing;
+    animation-duration: 2.0s;
+    animation-timing-function: steps(30, end);
+    animation-fill-mode: forwards;
+  }
+ 
+  @keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+  }
+ 
+/* .filter-ideas-time{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+} */
+ 
+.left-panel {
+    flex: 0 0 30%;
+    /* Set the left panel to take up 30% of the width */
+    display: flex;
+    flex-direction: column;
+    /* padding-right: 10px; */
+    /* max-width: 30%; */
+    /* flex-grow: 1; */
+  }
+ 
+  .domain-dropdown {
+    margin-top: 65px;
+    border-radius: 10px;
+    background-color: white;
+    /* width: 100%; */
+    /* width: max-content; */
+    width: 200px;
+  }
+ 
+  .topbox {
+    margin-top: 60px;
+  }
+ 
+  .gridbox {
+    margin-top: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10%;
+    display: flex;
+  }
+ 
+  .gridright {
+    margin-top: 60px;
+    border-radius: 10px;
+    background-color: white;
+    flex-grow: 1; /* Let the gridright section take up remaining space */
+    width: max-content;
+    max-width: 100%;
+  }
+ 
+  .ideas-judges {
+    /* flex: 1; */
+    /* flex-grow: 1;  */
+    /* Let the ideas-judges section take up the remaining space */
+    /* display: flex;
+    flex-direction: column;
+    align-items: stretch;   */
+    /* padding-left: 10px; */
+    /* width: 100%; */
+
+    display: flex;
+    /* justify-content: flex-end;
+    flex-grow: 1;
+    margin-right: 20px;
+    margin-left: -200px; */
+    width: 100%;
+    justify-content: center;
+}
+ 
+.gridContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    width: 100%;
+   
+}
+ 
+.left-section{
+  width: auto;
+}

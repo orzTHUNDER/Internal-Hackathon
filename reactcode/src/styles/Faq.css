@@ -1,0 +1,33 @@
+/* Faq.css */
+  .faq-title{
+    font-family: 'Roboto';
+    color: white;
+    font-size: 30px;
+  }
+ 
+  .question-faq{
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 16px;
+  }
+ 
+  .answer-faq{
+    font-family: 'Roboto';
+    font-size: 16px;
+  }
+ 
+  /* Faq.css */
+
+/* Style for each FAQ item */
+.faq-item {
+  width: calc(50% - 16px); /* Adjust the width as needed */
+  margin-right: 16px; /* Adjust the margin as needed */
+  margin-bottom: 16px; /* Adjust the margin as needed */
+}
+
+/* Clearfix to ensure items wrap correctly */
+.faq-container::after {
+  content: "";
+  display: table;
+  clear: both;
+}

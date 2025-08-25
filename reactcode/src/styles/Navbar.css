@@ -1,0 +1,64 @@
+/* Navbar.css */
+nav {
+  position: fixed;
+  
+  top: 0;
+  left: 0;
+  width: 100%;
+  /* background-color: rgb(0, 0, 41); */
+  background-color: black;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  /* margin-bottom: 90px; */
+}
+
+nav a {
+  color: white;
+  margin: 10px 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.nav-logo {
+  flex: 1;
+}
+
+.nav-links a.active {
+  text-decoration: underline;
+  color: rgb(110, 159, 227);
+}
+
+.nav-links {
+  flex: 6;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-auth {
+  display: flex;
+  align-items: center;
+  margin-right: 20px; /* Adjust margin to prevent login and register from going out of the screen */
+}
+
+@media (min-width: 768px) {
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vh;
+  }
+  .nav-links {
+    margin: 0 auto; /* Center the links */
+  }
+}
+
+.apply-tnr{
+  font-family: 'Roboto' !important;
+  font-size: medium !important;
+}
